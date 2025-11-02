@@ -1,0 +1,7 @@
+Largest element in an Array
+
+maximum = arr[0]
+        for x in arr[1:]:
+            if x > maximum:
+                maximum = x
+        return maximum
